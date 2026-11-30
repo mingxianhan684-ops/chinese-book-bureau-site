@@ -1712,4 +1712,34 @@ coverImages: [
   featured: false,
   comingSoon: false
 },
-  ];
+  {
+  id: "history-of-hong-kong-tycoons",
+  titleZh: "香港富豪发家史",
+  titleEn: "The Rise of Hong Kong Tycoons",
+  subtitleZh: "穷小子逆袭成香港首富：财富·权力·命运",
+  subtitleEn: "From Poverty to the Top: Wealth, Power, and Destiny",
+  authorZh: "詹姆斯克勤",
+  authorEn: "James Keqin",
+  category: "business-finance",
+  categoryZh: "商业与财富",
+  categoryEn: "Business & Wealth",
+  cover: "data/images/books/history-of-hong-kong-tycoons.jpg",
+  descriptionZh: "本书讲述香港富豪从普通人走向商业巅峰的创业历程，梳理他们把握时代机遇、积累财富和建立商业版图的关键经历，并探讨财富、权力、制度与个人命运之间的关系。",
+  descriptionEn: "This book traces the journeys of Hong Kong tycoons from modest beginnings to the heights of business success. It examines how they seized historic opportunities, accumulated wealth, built commercial empires, and navigated the complex relationship between wealth, power, institutions, and personal destiny.",
+  tags: [
+    "香港",
+    "富豪",
+    "创业",
+    "商业史",
+    "财富",
+    "企业家",
+    "Hong Kong",
+    "tycoons",
+    "business history"
+  ],
+  formats: ["Paperback"],
+  publishDate: "",
+  featured: false,
+  comingSoon: false
+},
+    ];
