@@ -2072,4 +2072,34 @@ coverImages: [
   featured: false,
   comingSoon: false
 },
-      ];
+      {
+  id: "taiwan-unification-countdown",
+  titleZh: "台湾统一进入倒计时",
+  titleEn: "Taiwan Unification Enters Countdown",
+  subtitleZh: "台海局势、政治博弈与未来走向",
+  subtitleEn: "Cross-Strait Relations, Political Strategy, and Possible Futures",
+  authorZh: "李晓东",
+  authorEn: "Li Xiaodong",
+  category: "politics-current-affairs",
+  categoryZh: "政治与时事",
+  categoryEn: "Politics & Current Affairs",
+  cover: "data/images/books/taiwan-unification-countdown.jpg",
+  descriptionZh: "本书围绕台海局势及两岸关系展开分析，从历史背景、政治博弈、国际环境与战略选择等角度，讨论作者对台湾问题未来走向的判断与观点。",
+  descriptionEn: "This book presents the author's analysis of cross-strait relations and the Taiwan issue. It examines historical context, political strategy, international influences, and possible future developments from the author's perspective.",
+  tags: [
+    "台湾",
+    "两岸关系",
+    "台海局势",
+    "国际政治",
+    "时事评论",
+    "政治分析",
+    "Taiwan",
+    "cross-strait relations",
+    "current affairs"
+  ],
+  formats: ["Paperback"],
+  publishDate: "",
+  featured: false,
+  comingSoon: false
+},
+    ];
