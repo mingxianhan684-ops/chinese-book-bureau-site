@@ -2012,4 +2012,34 @@ coverImages: [
   featured: false,
   comingSoon: false
 },
-      ];
+      {
+  id: "birthday",
+  titleZh: "生日",
+  titleEn: "Birthday",
+  subtitleZh: "他记得所有人的生日，终于，他想起了自己",
+  subtitleEn: "He Remembered Everyone’s Birthday—At Last, He Remembered His Own",
+  authorZh: "薄海波",
+  authorEn: "Bo Haibo",
+  category: "family-fiction",
+  categoryZh: "家庭与亲情",
+  categoryEn: "Family & Relationships",
+  cover: "data/images/books/birthday.jpg",
+  descriptionZh: "一个总是记得家人生日的男人，在自己六十五岁生日这一天，重新回望家庭、亲情与走过的人生。本书以温暖细腻的笔触，讲述陪伴、衰老、记忆与被忽略的自我。",
+  descriptionEn: "On his sixty-fifth birthday, a man who has always remembered everyone else's special day looks back on his family, relationships, and the life he has lived. This warm and reflective novel explores companionship, aging, memory, and the self that is too often forgotten.",
+  tags: [
+    "生日",
+    "六十五岁",
+    "家庭",
+    "亲情",
+    "衰老",
+    "人生回忆",
+    "birthday",
+    "family",
+    "aging"
+  ],
+  formats: ["Paperback"],
+  publishDate: "",
+  featured: false,
+  comingSoon: false
+},
+    ];
