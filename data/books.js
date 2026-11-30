@@ -1892,4 +1892,34 @@ coverImages: [
   featured: false,
   comingSoon: false
 },
-    ];
+    {
+  id: "today-i-dont-want-to-grow-up",
+  titleZh: "今天我不想长大，也许明天吧",
+  titleEn: "I Don't Want to Grow Up Today—Maybe Tomorrow",
+  subtitleZh: "不逃避成长，也不急着长大",
+  subtitleEn: "Embracing Growth Without Rushing to Grow Up",
+  authorZh: "欧文",
+  authorEn: "Owen",
+  category: "personal-growth",
+  categoryZh: "成长与生活",
+  categoryEn: "Personal Growth & Life",
+  cover: "data/images/books/today-i-dont-want-to-grow-up.jpg",
+  descriptionZh: "我想慢一点，发呆一点，不求急着完成自己，也不理会时间是否来得及。本书记录成长过程中的迷茫、疲惫、孤独与自我和解，告诉读者可以认真面对成长，也可以允许自己暂时停下来。",
+  descriptionEn: "A gentle reflection on confusion, exhaustion, loneliness, and self-acceptance while growing up. This book reminds readers that they can face growth honestly while still giving themselves permission to pause, breathe, and move at their own pace.",
+  tags: [
+    "成长",
+    "青春",
+    "生活感悟",
+    "自我和解",
+    "心理成长",
+    "随笔",
+    "growing up",
+    "self-acceptance",
+    "life reflections"
+  ],
+  formats: ["Paperback"],
+  publishDate: "",
+  featured: false,
+  comingSoon: false
+},
+      ];
