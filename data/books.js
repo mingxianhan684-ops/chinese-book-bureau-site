@@ -2102,4 +2102,34 @@ coverImages: [
   featured: false,
   comingSoon: false
 },
-    ];
+    {
+  id: "coldness-of-human-nature-loyalty-of-a-dog",
+  titleZh: "人性的冷漠，狗的忠诚",
+  titleEn: "The Coldness of Human Nature, The Loyalty of a Dog",
+  subtitleZh: "在人情冷暖中守候的忠诚",
+  subtitleEn: "A Story of Loyalty in an Unforgiving World",
+  authorZh: "Ting Jun",
+  authorEn: "Ting Jun",
+  category: "animal-fiction",
+  categoryZh: "动物与情感小说",
+  categoryEn: "Animal & Emotional Fiction",
+  cover: "data/images/books/coldness-of-human-nature-loyalty-of-a-dog.jpg",
+  descriptionZh: "在人情逐渐冷漠的世界里，一只狗依然守候在熟悉的地方，用沉默而坚定的忠诚等待主人。本书通过人与动物之间的关系，探讨信任、遗弃、孤独、人性与无条件的陪伴。",
+  descriptionEn: "In a world where human compassion has grown cold, a dog continues to wait with silent and unwavering loyalty. Through the bond between people and animals, this novel explores trust, abandonment, loneliness, human nature, and unconditional companionship.",
+  tags: [
+    "狗",
+    "忠诚",
+    "人性",
+    "动物小说",
+    "陪伴",
+    "情感故事",
+    "dog",
+    "loyalty",
+    "human nature"
+  ],
+  formats: ["Paperback"],
+  publishDate: "",
+  featured: false,
+  comingSoon: false
+},
+  ];
