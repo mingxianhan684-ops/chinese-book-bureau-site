@@ -1922,4 +1922,34 @@ coverImages: [
   featured: false,
   comingSoon: false
 },
-      ];
+      {
+  id: "warm-memories-volume-1",
+  titleZh: "温暖的记忆（上册）",
+  titleEn: "Warm Memories: Volume I",
+  subtitleZh: "你如何成为一个好爸爸",
+  subtitleEn: "How You Became a Good Dad",
+  authorZh: "王湘霞",
+  authorEn: "Wang Xiangxia",
+  category: "family-fiction",
+  categoryZh: "家庭与亲情",
+  categoryEn: "Family & Relationships",
+  cover: "data/images/books/warm-memories-volume-1.jpg",
+  descriptionZh: "跨越三十年的父子成长史，以一百个温暖故事、一百段珍贵记忆，记录一个孩子从第一声“爸爸”到自己成为父亲的历程。爱从陪伴开始，成长在理解中延续。",
+  descriptionEn: "A father and son's thirty-year journey told through one hundred heartwarming stories and precious memories. From a child's first word, “Dad,” to the day he becomes a father himself, love begins with companionship and growth continues through understanding.",
+  tags: [
+    "父子亲情",
+    "父亲",
+    "家庭",
+    "成长",
+    "温暖故事",
+    "亲情小说",
+    "father and son",
+    "family",
+    "parenting"
+  ],
+  formats: ["Paperback"],
+  publishDate: "",
+  featured: false,
+  comingSoon: false
+},
+  ];
