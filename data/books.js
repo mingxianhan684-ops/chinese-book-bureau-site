@@ -1832,4 +1832,34 @@ coverImages: [
   featured: false,
   comingSoon: false
 },
-        ];
+        {
+  id: "family-discount-melodrama",
+  titleZh: "家庭折扣里狗血戏",
+  titleEn: "The Melodrama in Family Discount",
+  subtitleZh: "当亲情、利益和生活压力碰撞在一起",
+  subtitleEn: "When Family, Money, and Everyday Pressures Collide",
+  authorZh: "韩京",
+  authorEn: "Han Jing",
+  category: "social-fiction",
+  categoryZh: "社会小说",
+  categoryEn: "Social Fiction",
+  cover: "data/images/books/family-discount-melodrama.jpg",
+  descriptionZh: "家庭生活看似平静，却常常因为金钱、购物、代际矛盾和琐碎利益上演一场场令人哭笑不得的闹剧。本书以幽默和讽刺的笔触，描写一个普通家庭在现实生活中的争吵、误解、算计与和解。",
+  descriptionEn: "Family life may appear peaceful, yet money, shopping, generational conflict, and small personal interests can quickly turn it into a dramatic comedy. With humor and satire, this novel portrays the arguments, misunderstandings, calculations, and reconciliations within an ordinary family.",
+  tags: [
+    "家庭",
+    "亲情",
+    "代际矛盾",
+    "社会讽刺",
+    "幽默小说",
+    "现实生活",
+    "family",
+    "satire",
+    "social fiction"
+  ],
+  formats: ["Paperback"],
+  publishDate: "",
+  featured: false,
+  comingSoon: false
+},
+  ];
