@@ -2042,4 +2042,34 @@ coverImages: [
   featured: false,
   comingSoon: false
 },
-    ];
+    {
+  id: "within-the-system",
+  titleZh: "体制内",
+  titleEn: "Within the System",
+  subtitleZh: "一座三级城市上演的权力、欲望与命运",
+  subtitleEn: "Power, Desire, and Destiny in a Third-Tier City",
+  authorZh: "田芳",
+  authorEn: "Tian Fang",
+  category: "political-fiction",
+  categoryZh: "政治与社会小说",
+  categoryEn: "Political & Social Fiction",
+  cover: "data/images/books/within-the-system.jpg",
+  descriptionZh: "故事发生在一座三级城市的机关体系中。会议室、办公室和深夜仍然亮着灯的办公楼背后，隐藏着复杂的人际关系、权力较量与个人欲望。本书描写身处体制中的人物如何在利益、原则和命运之间作出选择。",
+  descriptionEn: "Set within the government institutions of a third-tier city, this novel reveals the relationships, rivalries, and ambitions hidden behind conference rooms, offices, and late-night lights. Its characters must choose between personal interest, principle, power, and destiny.",
+  tags: [
+    "体制内",
+    "官场",
+    "权力",
+    "欲望",
+    "社会小说",
+    "职场",
+    "political fiction",
+    "power",
+    "bureaucracy"
+  ],
+  formats: ["Paperback"],
+  publishDate: "",
+  featured: false,
+  comingSoon: false
+},
+      ];
