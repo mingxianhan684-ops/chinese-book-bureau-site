@@ -1636,4 +1636,50 @@ coverImages: [
     isbnEbook: "",
     amazonUrl: ""
   }
+,
+  {
+    id: "where-mom-is-home-is",
+
+    titleZh: "妈妈在，家就在",
+    titleEn: "Where Mom Is, Home Is",
+
+    authorZh: "韩京",
+    authorEn: "Han Jing",
+
+    category: "family-fiction",
+    categoryZh: "家庭与亲情小说",
+    categoryEn: "Family Fiction",
+
+    tags: [
+      "母亲",
+      "家庭",
+      "亲情",
+      "陪伴",
+      "养老",
+      "家庭记忆",
+      "mother",
+      "family",
+      "companionship",
+      "aging",
+      "family memories"
+    ],
+
+    descriptionZh: "一部关于母亲、家庭与陪伴的温情作品，通过母子之间的日常生活，讲述家为何因母亲的存在而温暖完整。",
+    descriptionEn: "A heartfelt story about motherhood, family, and companionship, showing how a mother's presence gives a home its warmth and meaning.",
+
+    formats: ["paperback"],
+    formatZh: "纸书",
+    formatEn: "Print",
+
+    publishDate: "",
+    featured: false,
+    comingSoon: false,
+
+    coverImage: "data/images/books/where-mom-is-home-is.jpg",
+
+    isbnPaperback: "",
+    isbnHardcover: "",
+    isbnEbook: "",
+    amazonUrl: ""
+  }
 ];
