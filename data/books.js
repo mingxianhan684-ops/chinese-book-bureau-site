@@ -1862,4 +1862,34 @@ coverImages: [
   featured: false,
   comingSoon: false
 },
-  ];
+  {
+  id: "escape-from-tibet-dalai-lama-volume-2",
+  titleZh: "逃离西藏：达赖喇嘛（第二卷）",
+  titleEn: "Escape from Tibet: The Dalai Lama",
+  subtitleZh: "第二卷：高原风暴",
+  subtitleEn: "Volume II: Storms over the Plateau",
+  authorZh: "乔治·威廉",
+  authorEn: "George William",
+  category: "history-biography",
+  categoryZh: "历史与传记",
+  categoryEn: "History & Biography",
+  cover: "data/images/books/escape-from-tibet-dalai-lama-volume-2.jpg",
+  descriptionZh: "作为系列第二卷，本书继续讲述达赖喇嘛在西藏动荡局势中的艰难历程。面对背叛、逃亡和生存危机，主人公穿越高原，在不断聚集的风暴中寻找希望与出路。",
+  descriptionEn: "In this gripping second volume, the Dalai Lama continues his perilous journey through the turmoil of Tibet. Betrayal, escape, and the struggle for survival unfold as storm clouds gather over the high plateau.",
+  tags: [
+    "西藏",
+    "达赖喇嘛",
+    "历史",
+    "传记",
+    "逃亡",
+    "高原",
+    "Tibet",
+    "Dalai Lama",
+    "biography"
+  ],
+  formats: ["Paperback"],
+  publishDate: "",
+  featured: false,
+  comingSoon: false
+},
+    ];
