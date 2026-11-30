@@ -1952,4 +1952,34 @@ coverImages: [
   featured: false,
   comingSoon: false
 },
-  ];
+  {
+  id: "dreams-come-true",
+  titleZh: "美梦成真！",
+  titleEn: "Dreams Come True!",
+  subtitleZh: "一把钥匙，三户人家，笑料把日子过成家",
+  subtitleEn: "One Key, Three Families, and a Home Filled with Laughter",
+  authorZh: "晓彤",
+  authorEn: "Xiaotong",
+  category: "family-fiction",
+  categoryZh: "家庭与亲情",
+  categoryEn: "Family & Relationships",
+  cover: "data/images/books/dreams-come-true.jpg",
+  descriptionZh: "故事发生在休斯顿，来自不同文化背景的三户人家因为生活和梦想相遇。他们分享食物、面对困难、制造笑料，也在彼此陪伴中把陌生的城市变成温暖的家。有饭一起吃，有梦一起追。",
+  descriptionEn: "Set in Houston, this uplifting novel follows three families from different cultural backgrounds whose lives become connected through everyday challenges and shared dreams. They share meals, laughter, setbacks, and friendship, gradually turning an unfamiliar city into a place they can call home.",
+  tags: [
+    "休斯顿",
+    "家庭",
+    "邻里",
+    "移民生活",
+    "多元文化",
+    "梦想",
+    "Houston",
+    "family",
+    "community"
+  ],
+  formats: ["Paperback"],
+  publishDate: "",
+  featured: false,
+  comingSoon: false
+},
+    ];
