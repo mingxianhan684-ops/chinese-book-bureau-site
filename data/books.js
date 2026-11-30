@@ -1802,4 +1802,34 @@ coverImages: [
   featured: false,
   comingSoon: false
 },
-      ];
+      {
+  id: "my-falun-friends",
+  titleZh: "我的法轮朋友",
+  titleEn: "My Falun Friends",
+  subtitleZh: "关于信仰、友谊与人生选择的真实记录",
+  subtitleEn: "A Personal Account of Faith, Friendship, and Life Choices",
+  authorZh: "李坤",
+  authorEn: "Li Kun",
+  category: "memoir-society",
+  categoryZh: "纪实与社会",
+  categoryEn: "Memoir & Society",
+  cover: "data/images/books/my-falun-friends.jpg",
+  descriptionZh: "本书以作者的亲身经历和观察为线索，记录其与法轮功修炼者交往中的人物故事、思想交流与人生经历，并从个人视角探讨信仰、友谊、社会环境和人生选择。",
+  descriptionEn: "Drawing on personal experience and observation, this book recounts the author's encounters, conversations, and friendships with Falun Gong practitioners. It offers a personal perspective on faith, friendship, social circumstances, and individual life choices.",
+  tags: [
+    "纪实文学",
+    "人物故事",
+    "友谊",
+    "信仰",
+    "社会观察",
+    "个人回忆",
+    "memoir",
+    "faith",
+    "friendship"
+  ],
+  formats: ["Paperback"],
+  publishDate: "",
+  featured: false,
+  comingSoon: false
+},
+        ];
