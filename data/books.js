@@ -2162,4 +2162,34 @@ coverImages: [
   featured: false,
   comingSoon: false
 },
-    ];
+    {
+  id: "xingyi-master-li-luoneng",
+  titleZh: "形意拳大师——李洛能",
+  titleEn: "Li Luoneng: Master of Xingyi Quan",
+  subtitleZh: "真意，何以练一生？",
+  subtitleEn: "How Can One Pursue the True Meaning of Martial Arts for a Lifetime?",
+  authorZh: "王湘霞",
+  authorEn: "Wang Xiangxia",
+  category: "martial-arts",
+  categoryZh: "武术与传统文化",
+  categoryEn: "Martial Arts & Traditional Culture",
+  cover: "data/images/books/xingyi-master-li-luoneng.jpg",
+  descriptionZh: "本书以形意拳一代宗师李洛能的人生经历为主线，讲述他从求学访师到创立和传播形意拳的传奇历程，并介绍三体式、五行拳等核心技法及其武学思想与文化传承。",
+  descriptionEn: "This book traces the life and legacy of Li Luoneng, a great master of Xingyi Quan. It follows his search for teachers, the development and transmission of his martial art, and the principles behind foundational practices such as the Three-Body Posture and Five Elements Fists.",
+  tags: [
+    "李洛能",
+    "形意拳",
+    "中国武术",
+    "传统文化",
+    "三体式",
+    "五行拳",
+    "Xingyi Quan",
+    "Chinese martial arts",
+    "Li Luoneng"
+  ],
+  formats: ["Paperback"],
+  publishDate: "",
+  featured: false,
+  comingSoon: false
+},
+      ];
