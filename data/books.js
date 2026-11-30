@@ -1682,4 +1682,34 @@ coverImages: [
     isbnEbook: "",
     amazonUrl: ""
   }
-];
+{
+  id: "precious-ignorance",
+  titleZh: "可贵的无知",
+  titleEn: "Precious Ignorance",
+  subtitleZh: "艺术是直觉、本能与最新鲜的感受力",
+  subtitleEn: "Art Is Intuition, Instinct, and the Freshest Power of Perception",
+  authorZh: "程怡",
+  authorEn: "Cheng Yi",
+  category: "art-philosophy",
+  categoryZh: "艺术与思想",
+  categoryEn: "Art & Thought",
+  cover: "data/images/books/precious-ignorance.jpg",
+  descriptionZh: "这是一本关于艺术直觉、创作本能与感受力的思想作品。作者从音乐、绘画与文学等角度出发，探讨艺术创造中最真实、最自然的力量，以及保持敏锐感受力的重要性。",
+  descriptionEn: "A reflective exploration of artistic intuition, creative instinct, and perception. Through music, painting, literature, and other forms of expression, the book examines the natural forces behind creativity and the importance of preserving a fresh sensitivity to the world.",
+  tags: [
+    "艺术",
+    "艺术哲学",
+    "创造力",
+    "直觉",
+    "本能",
+    "感受力",
+    "art",
+    "creativity",
+    "intuition"
+  ],
+  formats: ["Paperback"],
+  publishDate: "",
+  featured: false,
+  comingSoon: false
+},
+  ];
