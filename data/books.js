@@ -1772,4 +1772,34 @@ coverImages: [
   featured: false,
   comingSoon: false
 },
-    ];
+    {
+  id: "the-kill-line",
+  titleZh: "斩杀线！",
+  titleEn: "The Kill Line",
+  subtitleZh: "一部关于“被允许活着”的小说",
+  subtitleEn: "A Novel About Being Allowed to Stay Alive",
+  authorZh: "佳梁",
+  authorEn: "Jia Liang",
+  category: "social-fiction",
+  categoryZh: "社会小说",
+  categoryEn: "Social Fiction",
+  cover: "data/images/books/the-kill-line.jpg",
+  descriptionZh: "不是被杀死，而是被允许活着。当系统开始筛选、资源需要等待、尊严成为稀缺品，每一个普通人都可能站在无形的斩杀线上。本书以现实主义笔触，记录人在时代压力下的挣扎、选择与沉默。",
+  descriptionEn: "They are not killed; they are merely allowed to remain alive. When systems begin to filter people, resources require endless waiting, and dignity becomes scarce, every ordinary person may find themselves standing on an invisible kill line. This social novel portrays struggle, choice, and silence under the pressures of the modern age.",
+  tags: [
+    "社会小说",
+    "现实主义",
+    "生存",
+    "制度",
+    "人性",
+    "尊严",
+    "social fiction",
+    "survival",
+    "realism"
+  ],
+  formats: ["Paperback"],
+  publishDate: "",
+  featured: false,
+  comingSoon: false
+},
+      ];
