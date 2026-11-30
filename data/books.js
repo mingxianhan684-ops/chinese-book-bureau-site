@@ -1982,4 +1982,34 @@ coverImages: [
   featured: false,
   comingSoon: false
 },
-    ];
+    {
+  id: "go-with-the-flow",
+  titleZh: "顺其自然",
+  titleEn: "Go With the Flow",
+  subtitleZh: "一部关于衰老、遗憾与接受生活的小说",
+  subtitleEn: "A Novel About Aging, Regret, and Accepting Life as It Unfolds",
+  authorZh: "曹雪",
+  authorEn: "Cao Xue",
+  category: "literary-fiction",
+  categoryZh: "文学小说",
+  categoryEn: "Literary Fiction",
+  cover: "data/images/books/go-with-the-flow.jpg",
+  descriptionZh: "这不是一个关于成功的故事，而是一个关于生存、衰老、遗憾和摆脱幻想的故事。小说描写一位中年女性在焦虑、野心与控制欲中逐渐疲惫，并最终学会接受生活本来的样子，重新寻找内心的平静。",
+  descriptionEn: "This is not a story about success, but about survival, aging, regret, and learning to live without illusion. Through the inner journey of a middle-aged woman exhausted by anxiety, ambition, and control, the novel explores acceptance, self-understanding, and quiet resilience.",
+  tags: [
+    "顺其自然",
+    "中年女性",
+    "衰老",
+    "遗憾",
+    "自我接纳",
+    "文学小说",
+    "aging",
+    "acceptance",
+    "literary fiction"
+  ],
+  formats: ["Paperback"],
+  publishDate: "",
+  featured: false,
+  comingSoon: false
+},
+      ];
