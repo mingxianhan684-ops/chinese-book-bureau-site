@@ -1591,4 +1591,49 @@ coverImages: [
     isbnEbook: "",
     amazonUrl: ""
   }
+,
+  {
+    id: "a-familys-new-year-dinner",
+
+    titleZh: "一家人的年饭",
+    titleEn: "A Family's New Year Dinner",
+
+    authorZh: "韩京",
+    authorEn: "Han Jing",
+
+    category: "family-fiction",
+    categoryZh: "家庭与亲情小说",
+    categoryEn: "Family Fiction",
+
+    tags: [
+      "年夜饭",
+      "家庭",
+      "亲情",
+      "春节",
+      "团圆",
+      "家庭记忆",
+      "New Year dinner",
+      "family",
+      "reunion",
+      "Chinese New Year"
+    ],
+
+    descriptionZh: "一部围绕一家人的年夜饭展开的温情小说，通过一张饭桌呈现亲情、团聚、生活变迁与家庭记忆。",
+    descriptionEn: "A heartfelt family novel centered on a Chinese New Year dinner, exploring reunion, changing lives, family bonds, and shared memories around one table.",
+
+    formats: ["paperback"],
+    formatZh: "纸书",
+    formatEn: "Print",
+
+    publishDate: "",
+    featured: false,
+    comingSoon: false,
+
+    coverImage: "data/images/books/a-familys-new-year-dinner.jpg",
+
+    isbnPaperback: "",
+    isbnHardcover: "",
+    isbnEbook: "",
+    amazonUrl: ""
+  }
 ];
