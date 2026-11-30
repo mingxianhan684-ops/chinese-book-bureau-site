@@ -1742,4 +1742,34 @@ coverImages: [
   featured: false,
   comingSoon: false
 },
+  {
+  id: "escape-from-the-tomb-terracotta-warriors",
+  titleZh: "逃出墓穴：兵马俑",
+  titleEn: "Escape from the Tomb: Terracotta Warriors",
+  subtitleZh: "一场穿越秦陵地下世界的生死冒险",
+  subtitleEn: "A Perilous Journey Through the Underground World of the Qin Mausoleum",
+  authorZh: "冰凌·翡翠",
+  authorEn: "Bingling Feicui",
+  category: "fiction-adventure",
+  categoryZh: "小说与冒险",
+  categoryEn: "Fiction & Adventure",
+  cover: "data/images/books/escape-from-the-tomb-terracotta-warriors.jpg",
+  descriptionZh: "一座沉睡千年的帝王陵墓，一支被封存在地下世界的兵马俑军团，一场关乎逃亡与生存的惊险旅程。本书以秦始皇陵和兵马俑为背景，融合历史想象、地下探险、悬疑与奇幻元素，讲述主人公逃出古老墓穴的生死冒险。",
+  descriptionEn: "An imperial tomb dormant for thousands of years, a terracotta army sealed beneath the earth, and a dangerous struggle for survival. Set against the world of the Qin mausoleum and its legendary warriors, this novel blends historical imagination, underground exploration, suspense, and fantasy.",
+  tags: [
+    "兵马俑",
+    "秦始皇陵",
+    "墓穴探险",
+    "历史小说",
+    "悬疑",
+    "奇幻",
+    "terracotta warriors",
+    "adventure",
+    "historical fiction"
+  ],
+  formats: ["Paperback"],
+  publishDate: "",
+  featured: false,
+  comingSoon: false
+},
     ];
