@@ -2132,4 +2132,34 @@ coverImages: [
   featured: false,
   comingSoon: false
 },
-  ];
+  {
+  id: "america-bankruptcy-coming-of-age-story",
+  titleZh: "美国，破产也是一种成长",
+  titleEn: "America, Bankruptcy Is a Coming-of-Age Story",
+  subtitleZh: "三次创业，两次破产，一次重生",
+  subtitleEn: "Three Startups, Two Bankruptcies, One Rebirth",
+  authorZh: "凯伦",
+  authorEn: "Karen",
+  category: "business-memoir",
+  categoryZh: "商业与创业",
+  categoryEn: "Business & Entrepreneurship",
+  cover: "data/images/books/america-bankruptcy-coming-of-age-story.jpg",
+  descriptionZh: "一名年轻毕业生拒绝按部就班的人生道路，选择在美国创业。三次创业、两次破产和一次重新出发，让他在失败、债务与现实压力中逐渐理解商业、责任和成长的意义。",
+  descriptionEn: "A young graduate rejects the ordinary path and chooses to build a business in America. Through three startups, two bankruptcies, and one rebirth, this entrepreneurial journey explores failure, debt, responsibility, resilience, and personal growth.",
+  tags: [
+    "美国创业",
+    "破产",
+    "商业",
+    "创业故事",
+    "失败与成长",
+    "重生",
+    "entrepreneurship",
+    "bankruptcy",
+    "business memoir"
+  ],
+  formats: ["Paperback"],
+  publishDate: "",
+  featured: false,
+  comingSoon: false
+},
+    ];
