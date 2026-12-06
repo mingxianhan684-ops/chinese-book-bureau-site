@@ -2272,4 +2272,24 @@ coverImages: [
   featured: false,
   comingSoon: false
 },
+    {
+  id: "chinese-kung-fu-monthly",
+  titleZh: "中国功夫月刊",
+  titleEn: "The Ultimate Martial Arts Magazine",
+  subtitleZh: "真武者，真秘诀，真功夫。",
+  subtitleEn: "Real Fighters. Real Secrets. Real Kung Fu.",
+  authorZh: "",
+  authorEn: "",
+  category: "martial-arts",
+  categoryZh: "武术与传统文化",
+  categoryEn: "Martial Arts & Traditional Culture",
+  cover: "data/images/books/chinese-kung-fu-monthly.jpg",
+  descriptionZh: "《中国功夫月刊》聚焦中国武术。封面以拳手、僧人和持剑习武者的形象，带出武术名家、传统技艺与武林掌故三个主题。",
+  descriptionEn: "The Ultimate Martial Arts Magazine focuses on Chinese kung fu. Its cover features a boxer, a monk, and a swordswoman, and highlights legendary masters, martial techniques, and stories from within the martial arts community.",
+  tags: ["中国功夫", "武术", "武术名家", "月刊", "kung fu", "Chinese martial arts", "magazine"],
+  formats: ["Magazine"],
+  publishDate: "",
+  featured: false,
+  comingSoon: false
+},
     ];
