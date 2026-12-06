@@ -2352,4 +2352,24 @@ coverImages: [
   featured: false,
   comingSoon: false
 },
+    {
+  id: "traffic-people-go-crazy-for-you",
+  titleZh: "流量",
+  titleEn: "Traffic",
+  subtitleZh: "人们为你疯狂",
+  subtitleEn: "People Go Crazy for You",
+  authorZh: "Wang He",
+  authorEn: "Wang He",
+  category: "social-fiction",
+  categoryZh: "社会小说",
+  categoryEn: "Social Fiction",
+  cover: "data/images/books/traffic-people-go-crazy-for-you.jpg",
+  descriptionZh: "一个人被选中，被无数人追捧，最后却被抹去。《流量》把这段起落放在社交媒体的聚光灯下：当屏幕上的点赞和关注变成衡量一个人的尺度，人们究竟看见了他什么？",
+  descriptionEn: "A man is chosen, adored, and finally erased. Set against the glow of social media, Traffic asks what people really see in someone when likes and follower counts become the measure of his worth.",
+  tags: ["网络流量", "社交媒体", "网络成名", "社会小说", "social media", "online fame", "social fiction"],
+  formats: [],
+  publishDate: "",
+  featured: false,
+  comingSoon: false
+},
     ];
