@@ -2332,4 +2332,24 @@ coverImages: [
   featured: false,
   comingSoon: false
 },
+    {
+  id: "the-drifting-soul",
+  titleZh: "漂泊的灵魂",
+  titleEn: "The Drifting Soul",
+  subtitleZh: "",
+  subtitleEn: "",
+  authorZh: "Ming Xian",
+  authorEn: "Ming Xian",
+  category: "literature",
+  categoryZh: "文学",
+  categoryEn: "Literature",
+  cover: "data/images/books/the-drifting-soul.jpg",
+  descriptionZh: "当未来不再催人向前，记忆也不再按顺序浮现，生活会是什么样子？《漂泊的灵魂》从这个问题出发，思索一种容许漂泊的生活：旅途可以没有终点，故事可以悬而未决，经历的意义也可以慢慢浮现。",
+  descriptionEn: "What happens when the future stops pressing us forward and memories surface out of order? The Drifting Soul considers a life that leaves room to drift, where a journey can stay open, a story can remain unfinished, and meaning can emerge in its own time.",
+  tags: ["文学", "漂泊", "记忆", "时间", "人生意义", "literature", "memory", "time", "meaning"],
+  formats: [],
+  publishDate: "",
+  featured: false,
+  comingSoon: false
+},
     ];
