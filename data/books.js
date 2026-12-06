@@ -2252,4 +2252,24 @@ coverImages: [
   featured: false,
   comingSoon: false
 },
+    {
+  id: "china-north-america-business-journal-2026-05-issue-1",
+  titleZh: "北美商机月刊（2026年5月·第1期）",
+  titleEn: "China-North America Business Journal (May 2026, Issue 1)",
+  subtitleZh: "北美，还有没有确定性的商机？",
+  subtitleEn: "Are There Still Business Opportunities in North America You Can Count On?",
+  authorZh: "",
+  authorEn: "",
+  category: "business-periodicals",
+  categoryZh: "商业期刊",
+  categoryEn: "Business Periodicals",
+  cover: "data/images/books/china-north-america-business-journal-2026-05-issue-1.jpg",
+  descriptionZh: "本期追问，在北美判断一门生意是否可靠，哪些依据仍然站得住脚？封面专题关注三个问题：追逐市场风口的思路为何失效，哪些行业原有的安全底线正在改变，以及创业者从一开始就容易忽略哪些风险。",
+  descriptionEn: "The May 2026 issue asks how to judge whether a business opportunity in North America is sound. Its cover feature examines why chasing market trends can fail, which industries are seeing their margins of safety shift, and what risks entrepreneurs can overlook at the outset.",
+  tags: ["北美市场", "商业机会", "行业风险", "商业月刊", "North America", "business opportunities", "business risk"],
+  formats: ["Magazine"],
+  publishDate: "",
+  featured: false,
+  comingSoon: false
+},
     ];
