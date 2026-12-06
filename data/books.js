@@ -2292,4 +2292,24 @@ coverImages: [
   featured: false,
   comingSoon: false
 },
+    {
+  id: "the-new-life-of-masashi-sotoda",
+  titleZh: "左田雅志的新生活",
+  titleEn: "The New Life of Masashi Sotoda",
+  subtitleZh: "在日本一座狭小的城市里，四个年轻人渐行渐远",
+  subtitleEn: "Four young souls drifting apart in a narrow Japanese city",
+  authorZh: "中野良子",
+  authorEn: "Ryoko Nakano",
+  category: "literary-fiction",
+  categoryZh: "文学小说",
+  categoryEn: "Literary Fiction",
+  cover: "data/images/books/the-new-life-of-masashi-sotoda.jpg",
+  descriptionZh: "四个年轻人生活在日本的同一座城市，彼此却渐渐疏远。中野良子以这段关系的变化为背景，写下左田雅志的新生活。",
+  descriptionEn: "Four young people share a city in Japan, even as they begin to drift apart. Their changing relationships form the backdrop to Masashi Sotoda’s new life in Ryoko Nakano’s novel.",
+  tags: ["日本", "青春", "城市生活", "人际关系", "文学小说", "Japan", "relationships", "literary fiction"],
+  formats: ["Paperback"],
+  publishDate: "",
+  featured: false,
+  comingSoon: false
+},
     ];
