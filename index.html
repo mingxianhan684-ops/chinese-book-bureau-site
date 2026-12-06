@@ -1400,9 +1400,26 @@
     position: relative;
   }
 
-  .cover-row .book-card {
-    pointer-events: none;
+ .cover-row .book-card {
+  pointer-events: auto;
+  cursor: inherit;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .cover-row .shelf:not(.dragging) .book-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow);
   }
+}
+
+.cover-row .book-card .book-caption {
+  margin: 9px 0 0;
+  font-size: 15px;
+  line-height: 1.4;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
 
   .cover-row .book-cover {
     padding: 0;
@@ -1477,7 +1494,10 @@
       image.draggable = false;
 
       frame.append(image);
-      card.append(frame);
+const caption = document.createElement("h3");
+caption.className = "book-caption";
+caption.textContent = text(book.titleZh, book.titleEn);
+card.append(frame, caption);
       return card.outerHTML;
     }).join("");
   };
