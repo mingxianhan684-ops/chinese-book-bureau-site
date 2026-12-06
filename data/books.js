@@ -2232,4 +2232,24 @@ coverImages: [
   featured: false,
   comingSoon: false
 },
+    {
+  id: "the-house-that-breathes",
+  titleZh: "会呼吸的房子",
+  titleEn: "The House That Breathes",
+  subtitleZh: "",
+  subtitleEn: "",
+  authorZh: "奥利弗亚",
+  authorEn: "",
+  category: "literary-fiction",
+  categoryZh: "文学小说",
+  categoryEn: "Literary Fiction",
+  cover: "data/images/books/the-house-that-breathes.jpg",
+  descriptionZh: "阳光从敞开的窗户照进来，一位女子坐在三角钢琴前弹奏。封面上这一幕呼应了书名，仿佛整间屋子也随着琴声一起呼吸。",
+  descriptionEn: "Sunlight streams through an open window as a woman plays a grand piano. The cover echoes the novel’s title, inviting the reader to imagine the room breathing in time with the music.",
+  tags: ["文学小说", "钢琴", "音乐", "literary fiction", "piano", "music"],
+  formats: ["Paperback"],
+  publishDate: "",
+  featured: false,
+  comingSoon: false
+},
     ];
