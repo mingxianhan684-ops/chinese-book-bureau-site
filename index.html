@@ -1395,5 +1395,174 @@
 
     setLanguage("en");
   </script>
+  <style>
+  .cover-row {
+    position: relative;
+  }
+
+  .cover-row .book-card {
+    pointer-events: none;
+  }
+
+  .cover-row .book-cover {
+    padding: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+
+  .cover-row .book-cover::before {
+    content: none;
+  }
+
+  .cover-row img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .cover-row .shelf {
+    cursor: grab;
+    user-select: none;
+  }
+
+  .cover-row .dragging {
+    cursor: grabbing;
+    scroll-snap-type: none;
+  }
+
+  @media (min-width: 951px) {
+    .cover-row .shelf {
+      grid-auto-columns: calc((100% - 64px) / 5);
+    }
+  }
+
+  .cover-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 32px;
+    height: 38px;
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    background: white;
+    color: var(--red);
+    box-shadow: var(--shadow);
+    cursor: pointer;
+    font-size: 23px;
+  }
+
+  .cover-arrow:first-of-type { left: -10px; }
+  .cover-arrow:last-of-type { right: -10px; }
+  .cover-arrow:disabled { visibility: hidden; }
+</style>
+
+<script src="data/home-books.js"></script>
+
+<script>
+(() => {
+  books.splice(0, books.length, ...homeBooks);
+
+  bookCard = function (book) {
+    return book.images.map(file => {
+      const card = document.createElement("article");
+      card.className = "book-card";
+
+      const frame = document.createElement("div");
+      frame.className = "book-cover";
+
+      const image = new Image();
+      image.src = "data/images/books/" + encodeURIComponent(file);
+      image.alt = text(book.titleZh, book.titleEn);
+      image.loading = "lazy";
+      image.draggable = false;
+
+      frame.append(image);
+      card.append(frame);
+      return card.outerHTML;
+    }).join("");
+  };
+
+  function addControls(shelf) {
+    if (!shelf.querySelector("img")) return;
+
+    const row = document.createElement("div");
+    row.className = "cover-row";
+    shelf.replaceWith(row);
+    row.append(shelf);
+    shelf.tabIndex = 0;
+
+    const buttons = [-1, 1].map(direction => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "cover-arrow";
+      button.textContent = direction < 0 ? "‹" : "›";
+      button.ariaLabel = direction < 0
+        ? text("上一本", "Previous book")
+        : text("下一本", "Next book");
+
+      button.onclick = () => {
+        const [first, second] = shelf.children;
+        if (!second) return;
+
+        const width = second.offsetLeft - first.offsetLeft;
+        const next = Math.round(shelf.scrollLeft / width) + direction;
+        shelf.scrollTo({ left: next * width, behavior: "smooth" });
+      };
+
+      row.append(button);
+      return button;
+    });
+
+    const update = () => {
+      buttons[0].disabled = shelf.scrollLeft <= 1;
+      buttons[1].disabled =
+        shelf.scrollWidth - shelf.clientWidth - shelf.scrollLeft <= 1;
+    };
+
+    shelf.addEventListener("scroll", update, { passive: true });
+    shelf.refreshArrows = update;
+    update();
+
+    let startX, startLeft;
+
+    shelf.onpointerdown = event => {
+      if (event.pointerType !== "mouse" || event.button !== 0) return;
+
+      startX = event.clientX;
+      startLeft = shelf.scrollLeft;
+      shelf.classList.add("dragging");
+      shelf.setPointerCapture(event.pointerId);
+    };
+
+    shelf.onpointermove = event => {
+      if (shelf.hasPointerCapture(event.pointerId)) {
+        shelf.scrollLeft = startLeft + startX - event.clientX;
+      }
+    };
+
+    shelf.onlostpointercapture = () => shelf.classList.remove("dragging");
+  }
+
+  const originalShelves = renderShelves;
+  renderShelves = function () {
+    originalShelves();
+    shelves.querySelectorAll(".shelf").forEach(addControls);
+  };
+
+  const originalResults = showResults;
+  showResults = function (title, matches) {
+    originalResults(title, matches);
+    document.querySelectorAll("#searchResults .shelf").forEach(addControls);
+  };
+
+  window.addEventListener("resize", () => {
+    document.querySelectorAll(".cover-row .shelf").forEach(shelf => {
+      shelf.refreshArrows();
+    });
+  });
+
+  renderShelves();
+})();
+</script>
 </body>
 </html>
