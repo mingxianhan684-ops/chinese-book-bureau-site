@@ -2212,4 +2212,24 @@ coverImages: [
   featured: false,
   comingSoon: false
 },
+    {
+  id: "where-are-we-going",
+  titleZh: "我们要去哪里？",
+  titleEn: "Where Are We Going?",
+  subtitleZh: "一部关于移民生存的小说",
+  subtitleEn: "A Novel of Immigrant Survival",
+  authorZh: "Yuxin",
+  authorEn: "Yuxin",
+  category: "social-fiction",
+  categoryZh: "社会小说",
+  categoryEn: "Social Fiction",
+  cover: "data/images/books/where-are-we-going.jpg",
+  descriptionZh: "失去家园之后，移民如何在陌生的城市安顿下来，照顾家人？这部小说写他们为生计奔波，也写他们在艰难的日子里守住尊严、保有人性的努力。",
+  descriptionEn: "After losing their homes, immigrants face the daily work of keeping their families safe in an unfamiliar city. The novel follows their struggle to make a living while holding on to their dignity and humanity.",
+  tags: ["移民文学", "移民生活", "家庭", "尊严", "社会小说", "immigrant fiction", "family", "dignity"],
+  formats: ["Paperback"],
+  publishDate: "",
+  featured: false,
+  comingSoon: false
+},
     ];
