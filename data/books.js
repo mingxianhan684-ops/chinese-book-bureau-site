@@ -2192,4 +2192,24 @@ coverImages: [
   featured: false,
   comingSoon: false
 },
-      ];
+      {
+  id: "a-fathers-silent-silhouette",
+  titleZh: "父亲沉默的背影",
+  titleEn: "A Father’s Silent Silhouette",
+  subtitleZh: "",
+  subtitleEn: "",
+  authorZh: "",
+  authorEn: "",
+  category: "family-fiction",
+  categoryZh: "家庭与亲情",
+  categoryEn: "Family & Relationships",
+  cover: "data/images/books/a-fathers-silent-silhouette.jpg",
+  descriptionZh: "这部现实主义小说写一位父亲如何承担责任，也写下一代如何理解他的沉默。家人之间有些话始终没有说出口，父亲做过的事却留在了他们的生活里。",
+  descriptionEn: "This realist novel explores how a father shoulders responsibility and how the next generation comes to understand his silence. Some things are never said aloud, yet what he does for his family stays with them.",
+  tags: ["父亲", "亲情", "责任", "代际传承", "现实主义小说", "fatherhood", "family fiction"],
+  formats: ["Paperback"],
+  publishDate: "",
+  featured: false,
+  comingSoon: false
+},
+    ];
