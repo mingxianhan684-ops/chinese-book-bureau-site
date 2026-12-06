@@ -2312,4 +2312,24 @@ coverImages: [
   featured: false,
   comingSoon: false
 },
+    {
+  id: "global-stock-market-crash",
+  titleZh: "全球股市崩盘即将到来！",
+  titleEn: "A Global Stock Market Crash Is Coming!",
+  subtitleZh: "",
+  subtitleEn: "",
+  authorZh: "金宇",
+  authorEn: "Jin Yu",
+  category: "business-finance",
+  categoryZh: "商业与财富",
+  categoryEn: "Business & Wealth",
+  cover: "data/images/books/global-stock-market-crash.jpg",
+  descriptionZh: "金宇以全球股市大幅下跌的风险为主题，在书名中提出警示。封面上一条向下延伸的红色行情线横贯地球，呼应了作者对全球市场的担忧。",
+  descriptionEn: "Jin Yu warns of the risk of a global stock market crash. A falling red price line cuts across the globe on the cover, echoing the concern expressed in the title.",
+  tags: ["全球股市", "股市崩盘", "金融风险", "金融市场", "global stock markets", "market crashes", "financial risk"],
+  formats: [],
+  publishDate: "",
+  featured: false,
+  comingSoon: false
+},
     ];
